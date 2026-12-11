@@ -1,0 +1,19 @@
+{
+  "name": "GharFlow — Tap-Only Home Money Flow",
+  "short_name": "GharFlow",
+  "description": "Zero-typing, tap-only Indian household money flow tracker & dashboard. 100% open source and offline-first.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#10b981",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
